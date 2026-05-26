@@ -1,46 +1,63 @@
 ﻿# =========================
-# SID FINAL SECURITY BOUNDARY
+# SID CLEAN GIT BOUNDARY
+# (SAFE FOR EXISTING REPO)
 # =========================
 
-# 🔴 CORE (NEVER UPLOAD)
-L1/
-L2/
-registry/
-vault/
-ledger/
-gateway/
-protocol/
-semantic/
-
-# 🔴 INTERNAL SYSTEM (NO GITHUB)
-cloud/
-api/
-billing/
-governance/
-sdk/
-tests/
-main.py
-
-# 🔴 EXECUTION & LOGS
-runtime/
-logs/
-history/
-
-# 🔴 TOOLS & TEMP
+# -------------------------
+# SYSTEM TEMP / NOISE
+# -------------------------
 __pycache__/
+*.pyc
 *.log
 *.tmp
 *.bak
-node_modules/
+*.cache
 
-# 🔴 IDE
+.DS_Store
+Thumbs.db
+
 .vscode/
 .cursor/
+.idea/
+
+node_modules/
+
+# -------------------------
+# LOCAL RUNTIME OUTPUT (NEVER COMMIT)
+# -------------------------
+runtime/
+logs/
+history/
+sandbox_output/
+
+# -------------------------
+# SECRETS / KEYS (NEVER COMMIT)
+# -------------------------
+*_SECRET*
+*_VAULT*
+*_KEY*
+*_IMMUTABLE*
+*_LOCK*
+
+# -------------------------
+# BACKUPS / EXPORTS (OPTIONAL SAFETY)
+# -------------------------
+backup/
+*.zip
+*.tar
+*.gz
+
+# -------------------------
+# FUTURE CORE PROTECTION (ONLY NEW FILES)
+# -------------------------
+# ⚠️ 只影響「未來新增」，不影響已 commit 歷史
+
+L1_TEMP/
+L2_TEMP/
+vault_temp/
+registry_temp/
 
 # =========================
-# 🟢 ONLY PUBLIC ALLOWED
+# PUBLIC IS ALWAYS ALLOWED
 # =========================
-!PUBLIC/
-!docs/
-!PROJECT_INDEX.md
-!README.md
+# （Git 預設追蹤，不需要寫 !）
