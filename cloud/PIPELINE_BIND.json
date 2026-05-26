@@ -1,0 +1,18 @@
+﻿{
+    "version":  "1.0.0",
+    "timestamp":  {
+                      "value":  "\/Date(1779720990905)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 10:56:30"
+                  },
+    "flow":  "L3 → L2 ONLY",
+    "name":  "SID_L3_TO_L2_PIPELINE",
+    "allowed_targets":  [
+                            "L2_GATEWAY"
+                        ],
+    "forbidden_targets":  [
+                              "L1_CORE"
+                          ],
+    "mode":  "STRICT_DETERMINISTIC",
+    "mutation_allowed":  false
+}

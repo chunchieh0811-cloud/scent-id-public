@@ -1,0 +1,11 @@
+﻿{
+    "status":  "SEALED_IMMUTABLE",
+    "layer":  "L2_GATEWAY",
+    "description":  "L2 Gateway fully frozen. No further mutation allowed.",
+    "version":  "1.0.0-FROZEN",
+    "seal_time":  {
+                      "value":  "\/Date(1779720539008)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 10:48:59"
+                  }
+}

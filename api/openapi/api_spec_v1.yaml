@@ -1,0 +1,19 @@
+﻿openapi: 3.0.0
+
+info:
+  title: Scent-ID API
+  version: v1
+
+paths:
+
+  /sid/generate:
+    post:
+      summary: Generate SID
+
+  /sid/verify:
+    post:
+      summary: Verify SID
+
+  /sid/resolve:
+    get:
+      summary: Resolve SID

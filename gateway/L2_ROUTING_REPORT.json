@@ -1,0 +1,19 @@
+﻿{
+    "entrypoint":  "core/scent_id_api.py",
+    "timestamp":  {
+                      "value":  "\/Date(1779709016818)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 07:36:56"
+                  },
+    "direct_L1_access":  false,
+    "deterministic_flow":  [
+                               "VERIFY",
+                               "AUTHORIZE",
+                               "SAFEGUARD",
+                               "REDUCER",
+                               "L1_CORE"
+                           ],
+    "decision_authority":  "CENTRALIZED_IN_L2",
+    "layer":  "L2_ROUTING_LOCK",
+    "status":  "LOCKED"
+}

@@ -1,0 +1,182 @@
+{
+  "identity_graph": {
+    "nodes": {},
+    "edges": []
+  },
+  "reconciliation_policy": {
+    "strategy": "weighted_similarity",
+    "drift_weight": 0.7,
+    "recency_weight": 0.3
+  },
+  "registry": {
+    "sid-test-001": {
+      "hash": "00000000000000000000000000000000",
+      "version": 1,
+      "cumulative_drift": 0,
+      "current_vector": [
+        1,
+        0,
+        0
+      ],
+      "is_locked": false
+    },
+    "TEST": {
+      "sid": "TEST",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 1,
+      "cumulative_drift": 0.0
+    },
+    "REPLAY_TEST": {
+      "sid": "REPLAY_TEST",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 1,
+      "history": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "ATTACK_TEST": {
+      "sid": "ATTACK_TEST",
+      "vector": [
+        1,
+        1,
+        1
+      ],
+      "version": 1,
+      "history": [
+        [
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    "STRESS_TEST": {
+      "sid": "STRESS_TEST",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 1,
+      "history": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "PERSIST_VERIFY": {
+      "sid": "PERSIST_VERIFY",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 1,
+      "history": [
+        [
+          1,
+          2,
+          3
+        ]
+      ]
+    },
+    "REBOOT_TEST": {
+      "sid": "REBOOT_TEST",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 4,
+      "history": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "cumulative_drift": 0.07610446140877136,
+      "last_drift": 0.025368153802923787
+    },
+    "FREEZE_TEST": {
+      "sid": "FREEZE_TEST",
+      "vector": [
+        1,
+        1,
+        1
+      ],
+      "version": 3,
+      "history": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "cumulative_drift": -4.440892098500626e-16,
+      "last_drift": -2.220446049250313e-16
+    },
+    "ISOLATION_TEST": {
+      "sid": "ISOLATION_TEST",
+      "vector": [
+        1,
+        2,
+        3
+      ],
+      "version": 2,
+      "history": [
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ]
+      ],
+      "cumulative_drift": 0.025368153802923787,
+      "last_drift": 0.025368153802923787
+    }
+  }
+}

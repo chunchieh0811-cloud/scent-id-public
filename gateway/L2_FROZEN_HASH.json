@@ -1,0 +1,26 @@
+﻿[
+    {
+        "hash":  "DA7C80ECE64D31A03154DA7FEA956C6DFB26584A264E1885F718A1EB4D1C7380",
+        "file":  "D:\\Scent-ID\\gateway\\authorize.py"
+    },
+    {
+        "hash":  "3196C83DFA2358D80563040436B92727C3450055AD40A7D6E4F0F757FC441B4C",
+        "file":  "D:\\Scent-ID\\gateway\\gateway_contract.md"
+    },
+    {
+        "hash":  "FE602A8FCA11DF5EE896965B7B10A2FCB1D0C3E7D6D7374BF33C8D144BC53DB6",
+        "file":  "D:\\Scent-ID\\gateway\\reducer.py"
+    },
+    {
+        "hash":  "10690783419DB5D9B4AB89AE38C312E120CFA00E7EEEBB472E79EEB4A6C88575",
+        "file":  "D:\\Scent-ID\\gateway\\safeguard.py"
+    },
+    {
+        "hash":  "00F55D18822A8FA52BABF88DA718658418B31828F06016E789C451669EAB69AE",
+        "file":  "D:\\Scent-ID\\gateway\\verify.py"
+    },
+    {
+        "hash":  "58378AD84C3837250A6F2C5722D4BFAB5AE3F4DC0D01F4E2984C488584E6DF72",
+        "file":  "D:\\Scent-ID\\gateway\\version_engine.py"
+    }
+]

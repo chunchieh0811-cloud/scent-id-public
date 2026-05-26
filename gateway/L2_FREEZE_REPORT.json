@@ -1,0 +1,22 @@
+﻿{
+    "architecture":  "ORDERED_DETERMINISTIC_GATEWAY",
+    "timestamp":  {
+                      "value":  "\/Date(1779708724324)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 07:32:04"
+                  },
+    "flow":  [
+                 "VERIFY",
+                 "AUTHORIZE",
+                 "SAFEGUARD",
+                 "REDUCER",
+                 "L1"
+             ],
+    "safeguard_order":  [
+                            "REPLAY_CHECK",
+                            "DRIFT_CHECK",
+                            "CONCURRENCY_LOCK"
+                        ],
+    "layer":  "L2_GATEWAY",
+    "status":  "INITIALIZED"
+}

@@ -1,0 +1,16 @@
+﻿{
+    "name":  "SID_L3_TO_L2_PIPELINE",
+    "timestamp":  {
+                      "value":  "\/Date(1779721458592)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 11:04:18"
+                  },
+    "forbidden":  [
+                      "L3 direct L1 access",
+                      "L3 decision making",
+                      "L2 bypass"
+                  ],
+    "rule":  "ALL_REQUESTS_MUST_PASS_L2_GATEWAY",
+    "flow":  "L3 → L2 → L1",
+    "status":  "ACTIVE"
+}

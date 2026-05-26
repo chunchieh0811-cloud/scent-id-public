@@ -1,0 +1,13 @@
+﻿{
+  "sid_demo_001": {
+    "current_vector": [0.6, 0.6, 0.2],
+    "versions": [
+      {
+        "version": 1,
+        "vector": [0.6, 0.6, 0.2],
+        "drift": 0.0,
+        "timestamp": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+﻿{
+    "version":  "1.0.0-FROZEN",
+    "seal_time":  {
+                      "value":  "\/Date(1779721457499)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 11:04:17"
+                  },
+    "authority":  "LOCKED",
+    "decision_model":  "DETERMINISTIC_ONLY",
+    "layer":  "L2_GATEWAY",
+    "status":  "SEALED_IMMUTABLE_FINAL"
+}
