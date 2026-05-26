@@ -1,0 +1,47 @@
+﻿# SID Pitch Deck
+# SID 簡報架構
+
+1. Cover
+   封面
+
+2. Problem
+   市場痛點
+
+3. AI Industry Pain Points
+   AI 產業問題
+
+4. Runtime Corruption Risks
+   Runtime 汙染風險
+
+5. Scent-ID Architecture
+   SID 架構
+
+6. Sandbox Isolation
+   Sandbox 隔離
+
+7. Locking Rule System
+   Locking Rule 系統
+
+8. PROJECT_INDEX Governance
+   PROJECT_INDEX 治理
+
+9. Market Opportunity
+   市場機會
+
+10. Business Model
+    商業模式
+
+11. Go-To-Market Strategy
+    市場策略
+
+12. Competitive Advantage
+    競爭優勢
+
+13. Development Progress
+    開發進度
+
+14. Funding Request
+    資金需求
+
+15. Future Vision
+    未來願景
