@@ -1,0 +1,32 @@
+﻿{
+    "summary":  [
+                    {
+                        "action":  "QUARANTINE",
+                        "count":  2
+                    },
+                    {
+                        "action":  "BLOCK_WRITE",
+                        "count":  10
+                    },
+                    {
+                        "action":  "REVIEW_REQUIRED",
+                        "count":  2
+                    },
+                    {
+                        "action":  "ALLOW_EXECUTE",
+                        "count":  10
+                    },
+                    {
+                        "action":  "READ_ONLY",
+                        "count":  3
+                    }
+                ],
+    "status":  "ACTIVE",
+    "timestamp":  {
+                      "value":  "\/Date(1779029565149)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月17日 下午 10:52:45"
+                  },
+    "total_files":  27,
+    "system":  "Scent-ID Gateway OS v1"
+}

@@ -1,0 +1,107 @@
+﻿[
+    {
+        "File":  "D:\\Scent-ID\\check_sync.ps1",
+        "Category":  "UNKNOWN",
+        "SizeKB":  0.69
+    },
+    {
+        "File":  "D:\\Scent-ID\\PROJECT_INDEX.md",
+        "Category":  "UNKNOWN",
+        "SizeKB":  0.93
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\api_server.py",
+        "Category":  "CORE",
+        "SizeKB":  6.39
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\core.ps1",
+        "Category":  "CORE",
+        "SizeKB":  1.39
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\io_adapter.py",
+        "Category":  "CORE",
+        "SizeKB":  0.29
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\ledger_gateway.ps1",
+        "Category":  "CORE",
+        "SizeKB":  0.22
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\LOCK.json",
+        "Category":  "CORE",
+        "SizeKB":  0.38
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\MAC_CORE.py",
+        "Category":  "CORE",
+        "SizeKB":  2.03
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\policy.py",
+        "Category":  "CORE",
+        "SizeKB":  0.31
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\rule.ps1",
+        "Category":  "CORE",
+        "SizeKB":  0.25
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\scent_id_api.py",
+        "Category":  "CORE",
+        "SizeKB":  5.51
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\compiler\\semantic_compiler.py",
+        "Category":  "CORE",
+        "SizeKB":  4.13
+    },
+    {
+        "File":  "D:\\Scent-ID\\governance\\MIGRATION_LOG.txt",
+        "Category":  "GOVERNANCE",
+        "SizeKB":  0.33
+    },
+    {
+        "File":  "D:\\Scent-ID\\governance\\PROJECT_INDEX.md",
+        "Category":  "GOVERNANCE",
+        "SizeKB":  0.82
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\event.log",
+        "Category":  "RUNTIME",
+        "SizeKB":  0.09
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\ledger.json",
+        "Category":  "RUNTIME",
+        "SizeKB":  0.09
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\START.ps1",
+        "Category":  "RUNTIME",
+        "SizeKB":  0.21
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\state.json",
+        "Category":  "RUNTIME",
+        "SizeKB":  0.17
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\event.log",
+        "Category":  "UNKNOWN",
+        "SizeKB":  0.16
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\ledger.json",
+        "Category":  "UNKNOWN",
+        "SizeKB":  0.16
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\state.json",
+        "Category":  "UNKNOWN",
+        "SizeKB":  0.16
+    }
+]

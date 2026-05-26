@@ -1,0 +1,11 @@
+﻿{
+    "scan_time":  {
+                      "value":  "\/Date(1779643363479)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 上午 01:22:43"
+                  },
+    "status":  "CLEAN_NO_DECISION_DETECTED",
+    "layer":  "006_api_gateway",
+    "notes":  "No keywords: reject/allow/deny/block/route/verify/decision found",
+    "risk_level":  "P1_STRUCTURAL_ONLY"
+}

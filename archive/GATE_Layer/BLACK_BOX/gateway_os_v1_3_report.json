@@ -1,0 +1,31 @@
+﻿{
+    "status":  "OK",
+    "total_files":  30,
+    "timestamp":  {
+                      "value":  "\/Date(1779030996206)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月17日 下午 11:16:36"
+                  },
+    "summary":  [
+                    {
+                        "category":  "ARCHIVE",
+                        "count":  2
+                    },
+                    {
+                        "category":  "CORE",
+                        "count":  10
+                    },
+                    {
+                        "category":  "GOVERNANCE",
+                        "count":  2
+                    },
+                    {
+                        "category":  "RUNTIME",
+                        "count":  13
+                    },
+                    {
+                        "category":  "SNAPSHOT",
+                        "count":  3
+                    }
+                ]
+}

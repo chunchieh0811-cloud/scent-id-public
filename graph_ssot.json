@@ -1,0 +1,406 @@
+{
+  "nodes": {
+    "genesis": {
+      "sid": "genesis",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [],
+      "children": [
+        "node_0",
+        "node_1",
+        "node_2",
+        "node_3",
+        "node_4",
+        "node_5",
+        "node_6",
+        "node_7",
+        "node_8",
+        "node_9",
+        "node_10",
+        "node_11",
+        "node_12",
+        "node_13",
+        "node_14",
+        "node_15",
+        "node_16",
+        "node_17",
+        "node_18",
+        "node_19"
+      ]
+    },
+    "node_0": {
+      "sid": "node_0",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_1": {
+      "sid": "node_1",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_2": {
+      "sid": "node_2",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_3": {
+      "sid": "node_3",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_4": {
+      "sid": "node_4",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_5": {
+      "sid": "node_5",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_6": {
+      "sid": "node_6",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_7": {
+      "sid": "node_7",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_8": {
+      "sid": "node_8",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_9": {
+      "sid": "node_9",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_10": {
+      "sid": "node_10",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_11": {
+      "sid": "node_11",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_12": {
+      "sid": "node_12",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_13": {
+      "sid": "node_13",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_14": {
+      "sid": "node_14",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_15": {
+      "sid": "node_15",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_16": {
+      "sid": "node_16",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_17": {
+      "sid": "node_17",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_18": {
+      "sid": "node_18",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "node_19": {
+      "sid": "node_19",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "genesis"
+      ],
+      "children": []
+    },
+    "merge_0": {
+      "sid": "merge_0",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_0",
+        "node_1"
+      ],
+      "children": []
+    },
+    "merge_1": {
+      "sid": "merge_1",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_1",
+        "node_2"
+      ],
+      "children": []
+    },
+    "merge_2": {
+      "sid": "merge_2",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_2",
+        "node_3"
+      ],
+      "children": []
+    },
+    "merge_3": {
+      "sid": "merge_3",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_3",
+        "node_4"
+      ],
+      "children": []
+    },
+    "merge_4": {
+      "sid": "merge_4",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_4",
+        "node_5"
+      ],
+      "children": []
+    },
+    "merge_5": {
+      "sid": "merge_5",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_5",
+        "node_6"
+      ],
+      "children": []
+    },
+    "merge_6": {
+      "sid": "merge_6",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_6",
+        "node_7"
+      ],
+      "children": []
+    },
+    "merge_7": {
+      "sid": "merge_7",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_7",
+        "node_8"
+      ],
+      "children": []
+    },
+    "merge_8": {
+      "sid": "merge_8",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_8",
+        "node_9"
+      ],
+      "children": []
+    },
+    "merge_9": {
+      "sid": "merge_9",
+      "vector": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "parents": [
+        "node_9",
+        "node_10"
+      ],
+      "children": []
+    }
+  },
+  "edges": []
+}

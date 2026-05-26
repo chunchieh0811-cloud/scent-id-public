@@ -1,0 +1,94 @@
+﻿[
+    {
+        "File":  "D:\\Scent-ID\\check_sync.ps1",
+        "Category":  "QUARANTINE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\PROJECT_INDEX.md",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\api_server.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\core.ps1",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\io_adapter.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\ledger_gateway.ps1",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\LOCK.json",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\MAC_CORE.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\policy.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\rule.ps1",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\scent_id_api.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\core\\compiler\\semantic_compiler.py",
+        "Category":  "CORE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\governance\\MIGRATION_LOG.txt",
+        "Category":  "GOVERNANCE"
+    },
+    {
+        "File":  "D:\\Scent-ID\\governance\\PROJECT_INDEX.md",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\event.log",
+        "Category":  "RUNTIME"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\guard_report.json",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\ledger.json",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\policy_report.json",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\START.ps1",
+        "Category":  "RUNTIME"
+    },
+    {
+        "File":  "D:\\Scent-ID\\runtime\\state.json",
+        "Category":  "EXEMPT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\event.log",
+        "Category":  "SNAPSHOT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\ledger.json",
+        "Category":  "SNAPSHOT"
+    },
+    {
+        "File":  "D:\\Scent-ID\\SNAPSHOT\\20260517_042523\\state.json",
+        "Category":  "SNAPSHOT"
+    }
+]

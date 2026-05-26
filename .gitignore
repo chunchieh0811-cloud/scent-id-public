@@ -1,0 +1,46 @@
+﻿# =========================
+# SID FINAL SECURITY BOUNDARY
+# =========================
+
+# 🔴 CORE (NEVER UPLOAD)
+L1/
+L2/
+registry/
+vault/
+ledger/
+gateway/
+protocol/
+semantic/
+
+# 🔴 INTERNAL SYSTEM (NO GITHUB)
+cloud/
+api/
+billing/
+governance/
+sdk/
+tests/
+main.py
+
+# 🔴 EXECUTION & LOGS
+runtime/
+logs/
+history/
+
+# 🔴 TOOLS & TEMP
+__pycache__/
+*.log
+*.tmp
+*.bak
+node_modules/
+
+# 🔴 IDE
+.vscode/
+.cursor/
+
+# =========================
+# 🟢 ONLY PUBLIC ALLOWED
+# =========================
+!PUBLIC/
+!docs/
+!PROJECT_INDEX.md
+!README.md

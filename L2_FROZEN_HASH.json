@@ -1,0 +1,154 @@
+﻿[
+    {
+        "hash":  "D5CC64A23152E8CFA6E4723E384B6AEE9CC823B63683B551F5906E2183FCF8B4",
+        "file":  "D:\\Scent-ID\\archive\\02_System_Garbage_Collapsed\\gateway_collapsed\\legacy_sid_gate_v17.py"
+    },
+    {
+        "hash":  "2AE356C064C223B0B7E5415815CD266DB10612FFC89136B33D860B19126EB9D5",
+        "file":  "D:\\Scent-ID\\archive\\02_System_Garbage_Collapsed\\gateway_collapsed\\legacy_v17_interactive_gate.py"
+    },
+    {
+        "hash":  "5770A5E02989CC26D5C5E76B1AD08D2A679CC7F8CEC0C460AACE56D84F6A2B33",
+        "file":  "D:\\Scent-ID\\archive\\02_System_Garbage_Collapsed\\gateway_collapsed\\legacy_verify_engine_v1.py"
+    },
+    {
+        "hash":  "D64772E0A80B66DE607FC246C5374EB14C80800E96E3D34EEF0BC376EBF31C8A",
+        "file":  "D:\\Scent-ID\\billing\\payment_gateway.py"
+    },
+    {
+        "hash":  "7185BB1EC893D0FC3E33C18F323C87F6D37D6133375B14E16C67F81ED5A6FF2D",
+        "file":  "D:\\Scent-ID\\core\\compiler\\semantic_compiler.py"
+    },
+    {
+        "hash":  "DC403D1F1D3775F8677575754033E4F42A4874B88A4FE051A8E1351E9EA9D4FD",
+        "file":  "D:\\Scent-ID\\core\\api_server.py"
+    },
+    {
+        "hash":  "25EECDB6EF4B3CD94587F66F2814341D0614016DF6D37F5E25431319B1D94973",
+        "file":  "D:\\Scent-ID\\core\\graph.py"
+    },
+    {
+        "hash":  "F75E0DD10FBC58141EA161021954D837597C10FF234D2ED624188721B975948B",
+        "file":  "D:\\Scent-ID\\core\\io_adapter.py"
+    },
+    {
+        "hash":  "2B5246A0C681A087660B03E96FD106F211711BE0006A4ABF209F7BFA965BFF35",
+        "file":  "D:\\Scent-ID\\core\\MAC_CORE.py"
+    },
+    {
+        "hash":  "CBDBC3A0F145BDFC368FD764C80F21F4708788C4EF5F47F47943BE7875E2AD63",
+        "file":  "D:\\Scent-ID\\core\\physics.py"
+    },
+    {
+        "hash":  "731021676B48ABE4FCDE94E8FEBB1B0B8E8B97BDB6CE20700F9815BA3FA90C6C",
+        "file":  "D:\\Scent-ID\\core\\scent_id_api.L2_BACKUP.py"
+    },
+    {
+        "hash":  "98BE038B09168E1775B01F386273B816E2F0BDF2AF55459675A0E8A891763E4C",
+        "file":  "D:\\Scent-ID\\core\\scent_id_api.py"
+    },
+    {
+        "hash":  "EBC0882A12135E24DF6863EE1E00F70E13CE821890447FDFC8058448AB01E123",
+        "file":  "D:\\Scent-ID\\core\\ssot.py"
+    },
+    {
+        "hash":  "DA7C80ECE64D31A03154DA7FEA956C6DFB26584A264E1885F718A1EB4D1C7380",
+        "file":  "D:\\Scent-ID\\gateway\\authorize.py"
+    },
+    {
+        "hash":  "FE602A8FCA11DF5EE896965B7B10A2FCB1D0C3E7D6D7374BF33C8D144BC53DB6",
+        "file":  "D:\\Scent-ID\\gateway\\reducer.py"
+    },
+    {
+        "hash":  "10690783419DB5D9B4AB89AE38C312E120CFA00E7EEEBB472E79EEB4A6C88575",
+        "file":  "D:\\Scent-ID\\gateway\\safeguard.py"
+    },
+    {
+        "hash":  "00F55D18822A8FA52BABF88DA718658418B31828F06016E789C451669EAB69AE",
+        "file":  "D:\\Scent-ID\\gateway\\verify.py"
+    },
+    {
+        "hash":  "58378AD84C3837250A6F2C5722D4BFAB5AE3F4DC0D01F4E2984C488584E6DF72",
+        "file":  "D:\\Scent-ID\\gateway\\version_engine.py"
+    },
+    {
+        "hash":  "52197CFDF597CB2E9E70E620B947D39F838A28AFDB3226D6E3340BE350D69F38",
+        "file":  "D:\\Scent-ID\\protocol\\core\\hash_engine\\sid_hash_engine.py"
+    },
+    {
+        "hash":  "2B1729CF4A68F8714E63634117F96ED98A45088CC1CA8595F76E3DFBAA2B57EF",
+        "file":  "D:\\Scent-ID\\protocol\\core\\physics\\drift_engine.py"
+    },
+    {
+        "hash":  "26DDE3709AB70122801E7DF77AA9E69AEF6A2BBBA77F8F2993E42AF4D8B1D17D",
+        "file":  "D:\\Scent-ID\\protocol\\core\\drift_observer.py"
+    },
+    {
+        "hash":  "A4054B227DEB4C2411087E55D31230FD34352334865E292B4D98CA1B77C2A98E",
+        "file":  "D:\\Scent-ID\\protocol\\core\\evolution_proposal.py"
+    },
+    {
+        "hash":  "1FD12AF70209D2D58BDB9DDFBBAF642F195DB512DEF0001A1E08922C4BC72FEF",
+        "file":  "D:\\Scent-ID\\protocol\\core\\governance.py"
+    },
+    {
+        "hash":  "AD02FE59F739175FF4DD741C89CE1CDBDD54EED2E2EFBEE2FE0DCA8AF08094BC",
+        "file":  "D:\\Scent-ID\\protocol\\core\\graph_engine.py"
+    },
+    {
+        "hash":  "C349C9CB1D9F9CAB81649B425EFFFB7B0DDAD144F3DEEAADF3243041C0363E7F",
+        "file":  "D:\\Scent-ID\\protocol\\core\\hash_engine.py"
+    },
+    {
+        "hash":  "09D94B9C5AA5C74DB19C7CA55CAFB30B57DD16A2C19AFDCA90640FCBE6CCE9AB",
+        "file":  "D:\\Scent-ID\\protocol\\core\\identity_graph.py"
+    },
+    {
+        "hash":  "996B304BD85C447C4374AF8C46ECB33D1363E5E64BE6C38E6BD1B1D41CF220B8",
+        "file":  "D:\\Scent-ID\\protocol\\core\\identity_graph_core.py"
+    },
+    {
+        "hash":  "00E649AB63F5BB8364463DA049315A397C2AC75DA72804EA5413E19848D93DC1",
+        "file":  "D:\\Scent-ID\\protocol\\core\\ir_layer.py"
+    },
+    {
+        "hash":  "F19AB1B397A7706DA7CDDD6BA111F6D16629B62015EFF9727DD0F2CA1C70ADFB",
+        "file":  "D:\\Scent-ID\\protocol\\core\\sid_engine.py"
+    },
+    {
+        "hash":  "C3BEC45DDC3B8B7EC961F2D4837FFF59BE79F369E405AAED434D32C3C3FB109A",
+        "file":  "D:\\Scent-ID\\protocol\\core\\sid_verification_engine.py"
+    },
+    {
+        "hash":  "1A5DCCDA26F5B36FC9828AA0C1CB8D7725660AB9355406DBE3901E4642A9F0BF",
+        "file":  "D:\\Scent-ID\\protocol\\core\\trace_engine.py"
+    },
+    {
+        "hash":  "2001F25D0DB98D4E39B239425ED3AB1D8DB29DE331A6081FA50CDD8F9BDD37AE",
+        "file":  "D:\\Scent-ID\\protocol\\core\\vector_engine.py"
+    },
+    {
+        "hash":  "8726271869E24077B234DD147CC3DC0CD0A642F61FFC5A6C59EB4F6A22F6E79D",
+        "file":  "D:\\Scent-ID\\protocol\\core\\verify_engine.py"
+    },
+    {
+        "hash":  "6685BCAA733A9ED3771DA159FE366FA17AAE9FE858A1CEA00778750C89A9BC53",
+        "file":  "D:\\Scent-ID\\protocol\\governance\\policy_engine.py"
+    },
+    {
+        "hash":  "4225E7D648EF9AA8E2A6C4B8ACB92B2CEC292D7341A4E74889C93C8B0B64E6E7",
+        "file":  "D:\\Scent-ID\\protocol\\models\\sid_models.py"
+    },
+    {
+        "hash":  "4167C1F07BC77CDB6C68FE2EDD0D551062D9AD3DEC4D5B342A16038B91E54141",
+        "file":  "D:\\Scent-ID\\protocol\\services\\drift_service.py"
+    },
+    {
+        "hash":  "8C782AD98E6FE4F60E1C04C239D83827D1E0E65EB67B9805A874803D30081BBF",
+        "file":  "D:\\Scent-ID\\protocol\\services\\registry_service.py"
+    },
+    {
+        "hash":  "B4BA45CCAB5917EF466C4FB1CF70CBF1410CD651A6A70524DA77BC81B8C192D4",
+        "file":  "D:\\Scent-ID\\protocol\\services\\sid_service.py"
+    }
+]

@@ -1,0 +1,32 @@
+﻿{
+    "summary":  [
+                    {
+                        "category":  "ARCHIVE",
+                        "count":  2
+                    },
+                    {
+                        "category":  "CORE",
+                        "count":  10
+                    },
+                    {
+                        "category":  "GOVERNANCE",
+                        "count":  2
+                    },
+                    {
+                        "category":  "RUNTIME",
+                        "count":  15
+                    },
+                    {
+                        "category":  "SNAPSHOT",
+                        "count":  3
+                    }
+                ],
+    "status":  "OK",
+    "timestamp":  {
+                      "value":  "\/Date(1779031856191)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月17日 下午 11:30:56"
+                  },
+    "total_files":  32,
+    "root":  "D:\\Scent-ID"
+}

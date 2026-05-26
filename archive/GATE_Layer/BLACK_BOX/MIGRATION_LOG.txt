@@ -1,0 +1,20 @@
+﻿# Scent-ID System Alignment Log (SSOT)
+
+## SYSTEM STATUS
+Core runtime stable. No legacy architecture exists.
+
+## ACTIVE COMPONENTS
+- Router
+- Ledger
+- Event Bus
+- State
+- Snapshot / Restore
+
+## RULES
+- No legacy systems
+- No versioning
+- No architecture expansion
+- Only D:\Scent-ID is valid root
+
+## STATE
+System is stable runtime mode.

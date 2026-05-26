@@ -1,0 +1,13 @@
+﻿{
+    "timestamp":  {
+                      "value":  "\/Date(1779704089152)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月25日 下午 06:14:49"
+                  },
+    "status":  "FROZEN",
+    "layer":  "L1_CORE",
+    "decision":  "NO_FURTHER_L1_MODIFICATION",
+    "verified_modules":  {
+                             "001-014":  "CONFIRMED_STABLE"
+                         }
+}

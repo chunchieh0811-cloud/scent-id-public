@@ -1,0 +1,14 @@
+﻿{
+    "system": "Scent-ID",
+    "lock": "STABILITY_LOCK_V1",
+    "status": "IMMUTABLE_CORE_ACTIVE",
+    "rules": [
+        "NO_DYNAMIC_ROUTER_REDEFINE",
+        "NO_MULTI_LEDGER_PATH",
+        "NO_KERNEL_REINTRODUCTION",
+        "NO_NEW_MODULE_LAYER"
+    ],
+    "entry": "D:\\Scent-ID\\START.ps1",
+    "ledger": "D:\\Scent-ID\\ledger.json",
+    "core": "D:\\Scent-ID\\CORE\\core.ps1"
+}

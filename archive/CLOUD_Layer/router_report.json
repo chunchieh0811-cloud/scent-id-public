@@ -1,0 +1,31 @@
+﻿{
+    "summary":  [
+                    {
+                        "action":  "QUARANTINE",
+                        "count":  2
+                    },
+                    {
+                        "action":  "BLOCK_WRITE",
+                        "count":  10
+                    },
+                    {
+                        "action":  "REVIEW_REQUIRED",
+                        "count":  2
+                    },
+                    {
+                        "action":  "ALLOW_EXECUTION",
+                        "count":  9
+                    },
+                    {
+                        "action":  "READ_ONLY",
+                        "count":  3
+                    }
+                ],
+    "status":  "ROUTER_V1_COMPLETE",
+    "timestamp":  {
+                      "value":  "\/Date(1779029058535)\/",
+                      "DisplayHint":  2,
+                      "DateTime":  "2026年5月17日 下午 10:44:18"
+                  },
+    "total_files":  26
+}
